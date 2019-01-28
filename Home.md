@@ -17,5 +17,11 @@ We thank Steve Riley and Raveena Chibbher who have contributed some of the lesso
 
 ## Lessons
 1. Installing Python https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/blob/master/Programming%20Basics%201%20Installing%20Python/Programming%20Basics%201%20Introduction%20to%20Python.ipynb
-
+2. Variable Types https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/blob/master/Programming%20Basics%202%20Variable%20Types/Programming%20Basics%202%20Variable%20Types.ipynb
+3. Data Structures https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/tree/master/Programming%20Basics%203%20Data%20Structures
+4. Flow Control https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/tree/master/Programming%20Basics%204%20Flow%20Control
+5. Functions and Classes https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/tree/master/Programming%20Basics%205%20Functions%20and%20Classes
+6. Files and IO Operations https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/tree/master/Programming%20Basics%206%20File%20and%20IO%20Operations
+7. Plotting https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/tree/master/Programming%20Basics%207%20Plotting
+8. Working with Data https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/tree/master/Programming%20Basics%208%20Working%20with%20Data
 
