@@ -1,7 +1,7 @@
 # Python Programming Group @ Emory
 
 ## Mission
-As scientists, we are increasingly required to program: to analyze data, train models, and make graphs. The **training gap** is that few of us are taught fundamentals of programming. At best, we learn only specific recipes. The **goal** of the Python group is to fill this gap. We teach programming fundamentals to scientists. We focus on fundamentals and applications that you will use in everyday scientific programming. 
+As scientists, we are increasingly required to program: to analyze data, train models, and make graphs. The **training gap** is that few of us are taught fundamentals of programming. At best, we learn only specific recipes. The **goal** of the Python group is to fill this gap. We teach programming fundamentals to scientists. We focus on fundamentals and applications that you will use in everyday scientific programming. For more experienced programmers, we provide a space to practice teaching and communicating programming in an accessible way. 
 
 ## Structure
 We **meet** once a week for a short lesson on programming, sometimes including an optional more advanced presentation. The **meeting time** for Spring 2018 is TBD. 
