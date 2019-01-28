@@ -10,7 +10,7 @@ We **meet** once a week for a short lesson on programming, sometimes including a
 You can **contact** Robert Thorstad (rthorst@emory.edu) for more information about the the group. We also maintain a list-serv. 
 
 ## Resources
-This github repository has lesson materials. We try to keep the repository as up to date as possible, although some may be out of date. Please feel free to **reuse** or **redistribute** the lesson materials freely. 
+This github repository has lesson materials. We try to keep the repository as up to date as possible, although some may be out of date. Please feel free to reuse or redistribute the lesson materials.
 
 ## Acknowledgments
 We thank Steve Riley, Raveena Chibbher, and Jacquelyn Ellison for contributing some of the lesson materials
