@@ -13,7 +13,7 @@ You can **contact** Robert Thorstad (rthorst@emory.edu) for more information abo
 This github repository has lesson materials. We try to keep the repository as up to date as possible, although some may be out of date. Please feel free to **reuse** or **redistribute** the lesson materials freely. 
 
 ## Acknowledgments
-We thank Steve Riley and Raveena Chibbher who have contributed some of the lesson materials
+We thank Steve Riley, Raveena Chibbher, and Jacquelyn Ellison for contributing some of the lesson materials
 
 ## Lessons
 1. Installing Python https://github.com/rthorst/Introduction-to-Python-for-Scientific-Programming/blob/master/Programming%20Basics%201%20Installing%20Python/Programming%20Basics%201%20Introduction%20to%20Python.ipynb
