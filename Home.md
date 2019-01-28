@@ -7,3 +7,5 @@ As scientists, we are increasingly required to program: to analyze data, train m
 We **meet** once a week for a short lesson on programming, sometimes including an optional more advanced presentation. The **meeting time** for Spring 2018 is TBD. 
 
 ## Contact 
+You can **contact** Robert Thorstad (rthorst@emory.edu) for more information about the the club. We also maintain a list-serv. 
+
